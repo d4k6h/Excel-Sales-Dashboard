@@ -5,7 +5,7 @@
 
 Interactive Excel dashboard built from a messy, simulated dataset of 1,600 sales transactions (AI-generated practice data).
 
-
+![Dashboard](/Dashboard.png)
 
 ## What I did
 - Cleaned the raw data (1,600 rows → 1,554): removed blanks and duplicates, trimmed spaces, standardised names and case
